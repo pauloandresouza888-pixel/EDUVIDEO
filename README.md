@@ -4,7 +4,7 @@ Aplicação web responsiva de estudo para cirurgia oral e exodontia. A tela inic
 
 ## Recursos
 
-- 21 questões autorais em múltipla escolha, casos clínicos e análise de assertivas.
+- 20 questões reformuladas em nível acadêmico avançado/muito difícil, em casos clínicos, análise de assertivas e cálculo aplicado, com comentários e referências às páginas do manual.
 - Trilhas por assunto, desafios de 5/10 questões ou maratona, e filtros de dificuldade.
 - XP, nível, sequência de acertos, missão diária e feedback encorajador.
 - Revisão das questões erradas, marcação para revisar, atalhos A–E/Enter e ajuste de texto.
